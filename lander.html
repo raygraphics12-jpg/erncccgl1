@@ -223,7 +223,7 @@ var RECO_LINK = "https://giftclick.org/?offer_id=5660&aff_id=26329";
 !function(){var p=new URLSearchParams(location.search),s1=p.get("s1"),s4=p.get("s4");
 function withSubs(u){
   var q=[];
-  if(s1) q.push("s1="+encodeURIComponent(s1));
+  if(s1) q.push("source="+encodeURIComponent(s1));
   if(s4) q.push("s4="+encodeURIComponent(s4));
   if(!q.length) return u;
   var sep = u.indexOf("?") >= 0 ? "&" : "?";
