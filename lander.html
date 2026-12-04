@@ -218,15 +218,16 @@ html,body{background:#F2F7F4;color:#0A1F13}
 /* ================= AFFILIATE LINK - edit it here =================
    RECO_LINK = button "Play EarnCash & Unlock" (the only link on this page)
    s1 and s4 from this page's address are added to it automatically. */
-var RECO_LINK = "https://taprkr.com/r/eyJ0IjoicmVjb3NvY2lhbC1jcHIiLCJ0aWQiOiJjMjRhYzgwZmJlNWI3OTJiNmE0YTgxNDlhYWU2ZDdkOCIsInRzIjoxNzk2MjI1NzE0MzY0fQ";
+var RECO_LINK = "https://giftclick.org/?offer_id=5660&aff_id=26329";
 /* ================================================================= */
 !function(){var p=new URLSearchParams(location.search),s1=p.get("s1"),s4=p.get("s4");
 function withSubs(u){
   var q=[];
   if(s1) q.push("s1="+encodeURIComponent(s1));
   if(s4) q.push("s4="+encodeURIComponent(s4));
-  q.push("feb=1");
-  return u + "?" + q.join("&");
+  if(!q.length) return u;
+  var sep = u.indexOf("?") >= 0 ? "&" : "?";
+  return u + sep + q.join("&");
 }
 var reco=withSubs(RECO_LINK);
 try{var l=document.createElement("link");l.rel="preconnect";l.href=new URL(reco).origin;document.head.appendChild(l)}catch(_){}
